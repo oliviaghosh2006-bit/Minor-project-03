@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Movie Search App</title>
+
+    <!-- Google Font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎬 Movie Search</h1>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="movieInput"
+            placeholder="Enter Movie Name">
+
+        <button id="searchBtn">
+
+            Search
+
+        </button>
+
+    </div>
+
+    <p id="error"></p>
+
+    <div id="loader" class="loader"></div>
+
+    <div class="movie-card" id="movieCard">
+
+        <img
+            id="poster"
+            src=""
+            alt="Movie Poster">
+
+        <h2 id="title">
+
+            Movie Title
+
+        </h2>
+
+        <p>
+
+            ⭐ IMDb Rating :
+            <span id="rating">--</span>
+
+        </p>
+
+        <p>
+
+            📅 Release :
+            <span id="released">--</span>
+
+        </p>
+
+        <p>
+
+            🎭 Genre :
+            <span id="genre">--</span>
+
+        </p>
+
+        <p>
+
+            ⏱ Runtime :
+            <span id="runtime">--</span>
+
+        </p>
+
+        <p>
+
+            🎬 Director :
+            <span id="director">--</span>
+
+        </p>
+
+        <p>
+
+            👨‍👩‍👧 Actors :
+            <span id="actors">--</span>
+
+        </p>
+
+        <p>
+
+            🌐 Language :
+            <span id="language">--</span>
+
+        </p>
+
+        <div class="plot">
+
+            <h3>Story</h3>
+
+            <p id="plot">
+
+                Search a movie to see the plot.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
